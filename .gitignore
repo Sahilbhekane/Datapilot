@@ -1,0 +1,24 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# secrets: never commit API keys
+.env
+.streamlit/secrets.toml
+
+# your own data and DataPilot outputs (the bundled sample is kept)
+*.csv
+!sample_messy_employees.csv
+*.xlsx
+*.xls
+*.parquet
+cleaned.*
+cleaning_report.*
+cleaning_recipe.json
+data_contract.json
+datapilot_cleaning.py
+datapilot_validate.py

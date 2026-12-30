@@ -1,0 +1,213 @@
+Employee_ID,Name,Gender,Age,City,Department,Salary,Joined,Experience_Years
+1001,Arjun Nair,Female,25.0,Hyderabad,Engineering,"98,000",2019-01-21,14.6
+1002,Sneha Patel,male,56.0,mysuru,Sales,84000,"August 31, 2018",3.1
+1003,Sneha Rao,male,29.0,Hyderabad,HR,67000,13/09/2022,13.5
+1004,Anita Nair,Male,33.0,Hyderabad,Sales,77000,"February 04, 2019",17.8
+1005,Rahul Patel,Female,50.0,Mysuru,Sales,76000,12/05/2021,19.9
+1006,Divya Shetty,Female,,Mysuru,HR,"107,000",27/10/2018,12.8
+1007,Rahul Patel,Male,25.0,Mumbai,Finance,101000,2024-06-05,8.5
+1008,Rahul Sharma,Male,51.0,Mumbai,Finance,"119,000",13/06/2025,1.5
+1009,Sneha Iyer,Male,43.0,Mysuru,HR,"51,000",07/11/2024,12.3
+1010,Kiran Patel,Female,52.0,Mumbai,Engineering,40000,2019-11-13,10.0
+1011,Divya Gowda,Female,45.0,Mysuru,Engineering,"59,000",11/09/2019,85.0
+1012,Vikram Nair,FEMALE,30.0,Mumbai,Engineering,83000,2023-12-30,15.2
+1013,Divya Rao,Female,56.0,Chennai,Finance,"80,000",2022-06-19,9.9
+1014,Ravi Reddy,female,42.0,Mysuru,Sales,106000,04/08/2018,0.0
+1015,Vikram Rao,Male,,Hyderabad,HR,"49,000",2025-02-11,23.9
+1016,Ravi Shetty,Female,,Mumbai,Finance,40000,14/08/2019,18.7
+1017,Meena Rao,Male,54.0,Bengaluru,HR,76000,"August 24, 2019",13.6
+1018,Ravi Gowda,Female,,Mumbai,Engineering,58000,"December 22, 2023",19.5
+1019,Kiran Reddy,Female,35.0,Bengaluru,Sales,55000,2023-10-22,8.9
+1020,Rahul Gowda,Male,43.0,Bengaluru,Engineering,"87,000",2021-12-02,2.0
+1021,Arjun Reddy,Female,21.0,Bengaluru,Sales,91000,2025-04-28,20.0
+1022,Suresh Reddy,Female,48.0,Chennai,Finance,"111,000",23/09/2021,20.0
+1023,Ravi Nair,Male,22.0,Mysuru,Finance,49000,2024-08-16,20.2
+1024,Arjun Nair,male,27.0,Mysuru,Engineering,"97,000",2019-07-25,24.7
+1025, Kiran Gowda ,Male,41.0,Bengaluru,HR,63000,2024-02-08,20.9
+1026,Anita Patel,Male,54.0,Hyderabad,Sales,95000,2018-03-18,19.4
+1027,Meena Nair,Male,28.0,Hyderabad,Finance,101000,2018-09-10,17.1
+1028,Ravi Rao,male,23.0,,Finance,"42,000",2023-09-11,14.0
+1029,Divya Reddy,Female,55.0,Mumbai,Engineering,91000,11/09/2023,17.5
+1030,Meena Patel,M,41.0,Mysuru,HR,39000,12/07/2025,10.7
+1031,Meena Iyer,MALE,29.0,Chennai,Finance,"89,000","June 18, 2020",23.8
+1032,Anita Reddy,Male,53.0,Mumbai,Sales,81000,2021-10-21,4.9
+1033,Asha Iyer,Female,22.0,Hyderabad,Sales,"79,000","September 19, 2021",15.6
+1034,Kiran Sharma,MALE,23.0,Mumbai,Finance,"53,000",12/01/2021,20.5
+1035,Divya Shetty,female,24.0,Mumbai,Sales,118000,2020-01-21,22.4
+1036, Priya Sharma ,male,28.0,Chennai,HR,88000,2018-02-17,24.9
+1037,Asha Reddy,Male,37.0,Mumbai,Engineering,"36,000",12/01/2020,23.3
+1038,Divya Nair,FEMALE,22.0,Hyderabad,Engineering,62000,01/06/2018,0.5
+1039,Kiran Shetty,Male,48.0,Chennai,HR,114000,"July 21, 2023",20.9
+1040, Kiran Iyer ,Male,29.0,Bengaluru,Sales,81000,24/11/2021,20.9
+1041,Priya Patel,male,,Mumbai,Sales,"94,000",2025-07-09,15.0
+1042,Meena Gowda,female,,Mumbai,Engineering,"72,000",2024-02-19,6.1
+1043,Asha Iyer,female,38.0,Bengaluru,Sales,"94,000",11/05/2025,6.2
+1044,Ravi Nair,Female,46.0,Bengaluru,Engineering,32000,2021-05-12,15.7
+1045,Suresh Patel,Female,52.0,Mysuru,Sales,49000,"March 09, 2021",15.5
+1046,Suresh Patel,Male,53.0,Mysuru,Sales,"102,000","March 07, 2018",14.6
+1047,Meena Iyer,M,49.0,Hyderabad,Engineering,"101,000","July 27, 2018",0.5
+1048,Asha Shetty,Male,53.0,Chennai,HR,98000,"January 12, 2019",13.1
+1049,Priya Reddy,male,50.0,Mumbai,Sales,93000,16/04/2022,12.0
+1050,Anita Reddy,Male,42.0,Hyderabad,Engineering,"62,000","April 22, 2025",17.3
+1051,Asha Shetty,Female,27.0,Hyderabad,HR,"118,000","June 10, 2020",99.0
+1052, Rahul Sharma ,MALE,26.0,Hyderabad,Finance,90000,2018-03-13,11.5
+1053,Sneha Reddy,male,26.0,Mysuru,HR,48000,2023-11-17,23.8
+1054,Suresh Iyer,Male,52.0,Chennai,Finance,"80,000",12/04/2018,0.1
+1055,Suresh Nair,FEMALE,41.0,Mumbai,Finance,"45,000",19/09/2021,8.1
+1056,Kiran Rao,FEMALE,,Chennai,HR,80000,"May 18, 2022",1.9
+1057,Priya Sharma,Male,39.0,Chennai,HR,"111,000",02/09/2019,24.3
+1058,Arjun Patel,Male,46.0,,Finance,"100,000",28/02/2024,18.0
+1059,Meena Gowda,female,56.0,Mumbai,HR,"46,000",2019-12-01,10.4
+1060,Suresh Gowda,Female,40.0,Mysuru,Engineering,"91,000","April 01, 2024",9.9
+1061,Divya Shetty,Male,42.0,Mysuru,Sales,"87,000",17/10/2022,13.7
+1062,Divya Sharma,female,,Chennai,Finance,"102,000",07/04/2020,18.7
+1063,Divya Reddy,FEMALE,24.0,Mysuru,Engineering,"93,000","February 10, 2021",24.2
+1064,Kiran Patel,Female,48.0,Chennai,Finance,"69,000",31/03/2018,0.8
+1065,Sneha Shetty,female,27.0,Bengaluru,Finance,"58,000",25/09/2019,13.1
+1066,Asha Rao,male,23.0,Hyderabad,Finance,112000,29/05/2021,15.7
+1067,Ravi Sharma,MALE,58.0,Hyderabad,Sales,"54,000",2022-05-09,5.6
+1068,Priya Shetty,Female,36.0,Bengaluru,Finance,90000,26/11/2023,13.7
+1069,Priya Rao,male,47.0,Mumbai,Engineering,"40,000",19/11/2020,16.7
+1070,Suresh Iyer,F,,Hyderabad,Sales,"55,000",2018-01-28,18.5
+1071, Kiran Gowda ,male,35.0,Chennai,Engineering,63000,23/04/2021,23.8
+1072,Rahul Patel,Male,30.0,Hyderabad,Engineering,"80,000",11/08/2018,0.6
+1073,Suresh Rao,M,,Mysuru,Finance,"44,000",22/11/2018,8.2
+1074,Anita Patel,Female,49.0,bengaluru,HR,"51,000",23/03/2019,2.0
+1075,Ravi Reddy,F,40.0,mysuru,HR,85000,26/12/2018,17.6
+1076,Rahul Reddy,F,,Chennai,Sales,"33,000",2025-01-31,6.2
+1077,Rahul Sharma,MALE,25.0,hyderabad,Sales,"107,000",2021-10-20,6.8
+1078,Suresh Iyer,FEMALE,25.0,Chennai,Finance,33000,15/08/2020,11.9
+1079,Sneha Shetty,Male,32.0,Hyderabad,Engineering,"31,000","May 27, 2021",19.3
+1080,Arjun Shetty,Female,26.0,Mysuru,Finance,"95,000",2020-03-19,18.8
+1081,Asha Shetty,female,48.0,Mysuru,Sales,"43,000",2018-10-23,15.6
+1082,Suresh Shetty,male,47.0,Hyderabad,Sales,88000,"December 15, 2024",5.9
+1083,Priya Gowda,Female,,mysuru,Engineering,"62,000",02/12/2020,11.0
+1084,Priya Reddy,female,,Bengaluru,Finance,61000,"September 10, 2023",5.8
+1085,Ravi Rao,Female,35.0,Mysuru,Sales,"87,000",12/03/2022,21.9
+1086,Vikram Reddy,M,32.0,Bengaluru,Sales,87000,2024-10-06,19.4
+1087, Suresh Iyer ,male,42.0,Bengaluru,Engineering,48000,30/06/2018,25.0
+1088,Arjun Patel,female,40.0,Hyderabad,Finance,"39,000",13/04/2020,19.9
+1089,Ravi Patel,Male,26.0,Chennai,HR,113000,2019-11-02,17.4
+1090,Sneha Rao,Female,,Mumbai,Engineering,"83,000",02/09/2022,21.6
+1091, Sneha Reddy ,Male,31.0,,Finance,84000,11/04/2019,10.2
+1092,Meena Rao,Male,46.0,Hyderabad,Engineering,"41,000","June 04, 2024",23.2
+1093,Priya Nair,Male,27.0,Bengaluru,Finance,"79,000",03/07/2023,7.5
+1094,Vikram Patel,Male,31.0,Mysuru,Finance,"111,000","June 28, 2020",10.1
+1095,Kiran Rao,Female,31.0,Mysuru,Sales,79000,11/01/2022,3.7
+1096,Anita Rao,female,50.0,Mumbai,Engineering,"100,000",2025-01-12,16.2
+1097,Anita Iyer,Female,32.0,Chennai,Engineering,"32,000","January 15, 2018",24.7
+1098,Vikram Shetty,Male,46.0,mumbai,Sales,43000,02/10/2018,9.0
+1099,Divya Rao,Male,26.0,hyderabad,Finance,70000,27/09/2023,1.4
+1100,Meena Rao,Male,,Mysuru,Engineering,"54,000",2019-06-24,7.2
+1101,Arjun Gowda,MALE,38.0,chennai,Engineering,88000,2019-08-12,12.6
+1102,Vikram Reddy,F,33.0,Mumbai,HR,53000,11/07/2022,15.9
+1103,Meena Gowda,Male,24.0,Hyderabad,Sales,"111,000",2022-01-13,13.9
+1104,Divya Patel,FEMALE,44.0,Bengaluru,Finance,"103,000",2019-08-22,8.3
+1105,Vikram Rao,Female,37.0,Mumbai,Sales,69000,"March 03, 2025",23.2
+1106,Kiran Nair,Female,48.0,Mysuru,Finance,"83,000",2023-10-01,22.4
+1107, Anita Rao ,male,57.0,Hyderabad,Engineering,"75,000",29/05/2021,13.1
+1108,Priya Nair,M,51.0,Mysuru,Engineering,"50,000",06/07/2019,23.4
+1109,Ravi Nair,Female,37.0,Mumbai,Finance,31000,"August 18, 2018",20.5
+1110,Divya Shetty,male,21.0,Mysuru,Engineering,"35,000","September 10, 2018",0.6
+1111,Ravi Rao,male,33.0,Chennai,Engineering,96000,"October 26, 2024",12.7
+1112,Ravi Gowda,Male,51.0,Chennai,Sales,98000,2018-01-27,21.1
+1113,Rahul Nair,Male,,,Sales,"59,000",22/03/2025,3.1
+1114,Divya Patel,FEMALE,34.0,mysuru,Engineering,40000,10/09/2023,4.2
+1115,Suresh Iyer,Male,42.0,Hyderabad,Finance,"106,000",2020-09-06,22.7
+1116,Divya Rao,Male,35.0,hyderabad,Sales,103000,14/06/2021,9.8
+1117,Meena Nair,male,27.0,Bengaluru,Sales,"109,000",2019-10-25,24.4
+1118,Suresh Rao,Male,25.0,hyderabad,Sales,105000,28/01/2022,20.4
+1119,Suresh Patel,male,34.0,Bengaluru,HR,"44,000",19/05/2018,23.7
+1120,Meena Sharma,MALE,42.0,Mumbai,Sales,84000,05/12/2020,8.8
+1121,Arjun Iyer,Female,22.0,Bengaluru,HR,"82,000",2018-05-08,92.5
+1122,Asha Reddy,Male,39.0,Mumbai,Sales,"51,000",22/11/2022,13.1
+1123,Rahul Sharma,Female,32.0,Hyderabad,HR,93000,2024-08-24,23.9
+1124,Meena Gowda,Male,35.0,Bengaluru,Finance,93000,11/11/2019,23.5
+1125,Suresh Sharma,F,46.0,Bengaluru,HR,"80,000",2018-12-19,22.2
+1126,Priya Patel,M,,Hyderabad,Sales,"88,000","June 04, 2019",14.9
+1127,Arjun Nair,Female,41.0,Mumbai,Engineering,"51,000",2023-03-13,17.2
+1128,Rahul Reddy,MALE,30.0,hyderabad,HR,"49,000","October 11, 2020",8.2
+1129,Arjun Reddy,Female,27.0,Mysuru,Engineering,51000,18/05/2025,4.9
+1130,Suresh Gowda,FEMALE,27.0,Chennai,Finance,"111,000",2019-03-14,5.2
+1131,Sneha Patel,Male,39.0,Chennai,Sales,89000,01/04/2018,6.4
+1132,Sneha Patel,Male,58.0,Chennai,Finance,"59,000",15/08/2025,16.0
+1133, Anita Sharma ,female,,Chennai,Finance,"110,000",2019-10-03,21.2
+1134,Sneha Nair,Female,45.0,,Engineering,92000,12/03/2019,6.3
+1135,Kiran Iyer,Male,50.0,bengaluru,HR,99000,"April 19, 2020",11.9
+1136,Sneha Shetty,Male,32.0,Hyderabad,HR,80000,06/10/2023,18.2
+1137,Priya Gowda,F,21.0,Mumbai,HR,"39,000",2022-09-11,15.7
+1138,Priya Patel,Male,46.0,Bengaluru,Engineering,"89,000",18/05/2020,3.2
+1139,Divya Reddy,M,47.0,Chennai,HR,89000,"April 20, 2021",16.2
+1140,Kiran Gowda,Female,48.0,Mumbai,HR,"116,000",2020-02-01,0.1
+1141,Priya Iyer,Female,26.0,Chennai,Sales,"114,000",24/01/2022,23.2
+1142,Vikram Iyer,Male,,Mysuru,Sales,111000,13/07/2024,16.4
+1143,Priya Sharma,Male,,chennai,Engineering,87000,20/11/2021,5.2
+1144,Suresh Sharma,female,34.0,Bengaluru,Sales,"97,000","November 19, 2018",21.0
+1145,Kiran Nair,Female,24.0,Mysuru,Finance,"91,000",29/03/2023,17.5
+1146,Vikram Rao,Male,50.0,Chennai,HR,"119,000",2024-04-23,16.6
+1147,Anita Sharma,Male,22.0,Mumbai,Sales,32000,02/11/2024,17.1
+1148,Rahul Nair,male,47.0,Mumbai,HR,"110,000",2019-06-04,2.4
+1149,Divya Reddy,Female,48.0,Mumbai,HR,62000,19/03/2024,20.7
+1150,Sneha Iyer,Female,43.0,Mumbai,Engineering,"56,000",2025-05-05,19.8
+1151,Priya Nair,Male,23.0,Bengaluru,Finance,"81,000",2024-03-20,13.6
+1152,Asha Rao,Male,51.0,Hyderabad,Finance,107000,19/05/2025,19.7
+1153,Anita Sharma,male,50.0,bengaluru,Finance,110000,14/12/2019,16.6
+1154,Anita Rao,Female,29.0,Mumbai,Engineering,"69,000","April 21, 2024",6.5
+1155,Arjun Rao,Female,58.0,Bengaluru,Finance,36000,"August 01, 2023",13.1
+1156,Sneha Shetty,male,,Chennai,Finance,106000,"August 21, 2024",24.5
+1157, Ravi Shetty ,Male,21.0,Bengaluru,Sales,"84,000",20/01/2018,17.1
+1158, Ravi Nair ,female,57.0,Bengaluru,HR,61000,"January 21, 2023",18.6
+1159,Suresh Nair,MALE,56.0,Mumbai,Sales,120000,2023-08-03,16.7
+1160,Asha Rao,Male,26.0,Mysuru,Finance,79000,2021-06-28,18.2
+1161,Arjun Iyer,Female,31.0,Mysuru,Finance,"48,000",2019-04-24,23.8
+1162,Rahul Gowda,FEMALE,24.0,Hyderabad,HR,109000,"April 20, 2025",20.0
+1163,Suresh Rao,Male,40.0,Chennai,Engineering,104000,22/10/2022,9.4
+1164,Priya Rao,FEMALE,48.0,Mysuru,Engineering,"50,000",30/07/2024,7.2
+1165,Divya Shetty,Female,55.0,Mysuru,HR,100000,2023-06-09,5.0
+1166,Anita Patel,Female,37.0,bengaluru,HR,105000,2018-02-08,11.5
+1167,Kiran Patel,Female,54.0,Mysuru,Engineering,"71,000","May 07, 2023",14.7
+1168,Meena Gowda,Female,43.0,Chennai,HR,81000,20/10/2023,6.2
+1169,Arjun Shetty,male,,Bengaluru,Sales,"74,000","February 23, 2021",15.2
+1170,Vikram Shetty,MALE,38.0,Hyderabad,Engineering,"84,000",2019-02-02,19.2
+1171,Asha Iyer,Male,45.0,Mumbai,Finance,"40,000",23/04/2018,0.9
+1172, Ravi Patel ,Male,26.0,Bengaluru,Finance,"62,000","July 29, 2021",5.8
+1173, Meena Iyer ,Male,35.0,Bengaluru,Sales,52000,2018-06-08,23.5
+1174,Asha Gowda,female,30.0,,Finance,70000,24/01/2018,16.9
+1175,Ravi Shetty,F,45.0,Chennai,Engineering,45000,2022-03-16,9.5
+1176,Anita Rao,Female,33.0,Hyderabad,HR,34000,05/10/2019,1.9
+1177,Meena Shetty,Male,45.0,Mumbai,HR,32000,17/01/2025,11.3
+1178,Rahul Sharma,female,35.0,mysuru,Finance,37000,"January 09, 2020",11.3
+1179,Priya Patel,female,22.0,Mysuru,HR,"64,000",2024-05-27,8.4
+1180,Arjun Shetty,female,53.0,Hyderabad,Finance,37000,"January 28, 2025",23.1
+1181,Ravi Gowda,Male,48.0,Mumbai,Finance,63000,04/09/2020,2.4
+1182,Asha Gowda,Male,22.0,Chennai,Sales,86000,2023-09-11,12.8
+1183,Divya Gowda,M,23.0,Mysuru,Engineering,82000,2020-06-13,14.3
+1184,Kiran Nair,Male,26.0,Mysuru,Engineering,107000,2023-07-23,4.4
+1185,Kiran Rao,Male,54.0,Mumbai,HR,82000,"August 15, 2018",20.3
+1186,Rahul Sharma,Male,51.0,hyderabad,HR,"47,000",2025-06-18,6.2
+1187,Suresh Iyer,M,49.0,Mysuru,HR,96000,20/10/2018,8.9
+1188,Sneha Rao,Female,52.0,Hyderabad,Engineering,"87,000",04/10/2023,13.3
+1189,Ravi Reddy,male,40.0,,HR,"62,000",24/03/2024,0.5
+1190, Vikram Shetty ,Male,27.0,Mumbai,Sales,"74,000","January 20, 2019",4.5
+1191, Vikram Gowda ,male,46.0,mysuru,Engineering,47000,"January 28, 2024",5.7
+1192,Rahul Patel,Male,22.0,Hyderabad,Sales,"111,000","May 12, 2022",10.5
+1193,Asha Iyer,Female,42.0,Hyderabad,Sales,"85,000",2024-04-30,20.4
+1194,Meena Iyer,Male,21.0,Mumbai,Finance,"76,000","March 23, 2019",4.7
+1195,Anita Rao,male,46.0,Bengaluru,Sales,88000,06/02/2025,20.2
+1196,Vikram Gowda,Female,23.0,,Finance,"109,000",2019-02-16,3.0
+1197,Asha Gowda,MALE,31.0,Hyderabad,HR,"45,000","September 05, 2018",24.0
+1198,Vikram Nair,female,29.0,Mysuru,Sales,67000,"July 24, 2022",7.2
+1199,Priya Shetty,Male,33.0,Mumbai,Finance,"100,000",2022-02-11,22.3
+1200,Priya Rao,MALE,33.0,Chennai,Sales,95000,2024-02-15,24.2
+1059,Meena Gowda,female,56.0,Mumbai,HR,"46,000",2019-12-01,10.4
+1041,Priya Patel,male,,Mumbai,Sales,"94,000",2025-07-09,15.0
+1035,Divya Shetty,female,24.0,Mumbai,Sales,118000,2020-01-21,22.4
+1103,Meena Gowda,Male,24.0,Hyderabad,Sales,"111,000",2022-01-13,13.9
+1185,Kiran Rao,Male,54.0,Mumbai,HR,82000,"August 15, 2018",20.3
+1199,Priya Shetty,Male,33.0,Mumbai,Finance,"100,000",2022-02-11,22.3
+1096,Anita Rao,female,50.0,Mumbai,Engineering,"100,000",2025-01-12,16.2
+1005,Rahul Patel,Female,50.0,Mysuru,Sales,76000,12/05/2021,19.9
+1030,Meena Patel,M,41.0,Mysuru,HR,39000,12/07/2025,10.7
+1169,Arjun Shetty,male,,Bengaluru,Sales,"74,000","February 23, 2021",15.2
+1172, Ravi Patel ,Male,26.0,Bengaluru,Finance,"62,000","July 29, 2021",5.8
+1019,Kiran Reddy,Female,35.0,Bengaluru,Sales,55000,2023-10-22,8.9
